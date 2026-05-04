@@ -1,0 +1,1 @@
+![Architecture Diagram](vpc.drawio.svg)
